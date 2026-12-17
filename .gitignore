@@ -1,0 +1,33 @@
+# Company data (never upload)
+*.csv
+*.pkl
+*.pickle
+*.parquet
+*.xlsx
+data/
+outputs/
+
+# Trained models
+*.joblib
+models/
+
+# Secrets and credentials
+.env
+*.env
+secrets.*
+credentials.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
